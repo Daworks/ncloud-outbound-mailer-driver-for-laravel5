@@ -1,5 +1,15 @@
 # Ncloud Mailer for Laravel 5
 
+> **⚠️ 이 패키지는 더 이상 유지보수하지 않습니다 (abandoned).** 대신 [daworks/simple-n-easy-notification-service](https://github.com/Daworks/simple-n-easy-notification-service)를 사용하세요.
+>
+> ```bash
+> composer require daworks/simple-n-easy-notification-service
+> ```
+>
+> Ncloud Cloud Outbound Mailer가 Simple & Easy Notification Service(SENS)로 통합되어, 기존 v1 메일 API는 SENS로 이관된 프로젝트에서만 이관 후 12개월 동안 쓸 수 있습니다.
+>
+> 새 패키지는 Laravel 11~13을 지원합니다. 앱을 Laravel 11 이상으로 올린 뒤 옮기세요.
+
 이 패키지는 Laravel 5.x에서 Ncloud Cloud Outbound Mailer를 사용할 수 있게 해주는 메일러 드라이버입니다.
 
 
